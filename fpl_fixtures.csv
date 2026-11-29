@@ -110,9 +110,9 @@ fixture_id,event,kickoff_utc,kickoff_local,started,finished,minutes,home_team,ho
 107,11,2026-11-22T16:30:00Z,2026-11-22 17:30,True,True,90,Liverpool,LIV,Man Utd,MUN,4.0,0.0,4-0,LIV,3,4
 103,11,2026-11-23T20:00:00Z,2026-11-23 21:00,True,True,90,Brentford,BRE,Everton,EVE,4.0,0.0,4-0,BRE,3,4
 119,12,2026-11-27T20:00:00Z,2026-11-27 21:00,True,False,90,Nott'm Forest,NFO,Chelsea,CHE,3.0,2.0,,,4,2
-117,12,2026-11-28T15:00:00Z,2026-11-28 16:00,True,False,88,Leeds,LEE,Coventry City,COV,3.0,0.0,,,2,3
-118,12,2026-11-28T15:00:00Z,2026-11-28 16:00,True,False,86,Man Utd,MUN,Brentford,BRE,0.0,3.0,,,3,3
-116,12,2026-11-28T17:30:00Z,2026-11-28 18:30,False,False,0,Ipswich Town,IPS,Aston Villa,AVL,,,,,3,2
+117,12,2026-11-28T15:00:00Z,2026-11-28 16:00,True,False,90,Leeds,LEE,Coventry City,COV,3.0,0.0,,,2,3
+118,12,2026-11-28T15:00:00Z,2026-11-28 16:00,True,False,90,Man Utd,MUN,Brentford,BRE,0.0,4.0,,,3,3
+116,12,2026-11-28T17:30:00Z,2026-11-28 18:30,True,False,90,Ipswich Town,IPS,Aston Villa,AVL,2.0,2.0,,,3,2
 114,12,2026-11-29T12:00:00Z,2026-11-29 13:00,False,False,0,Everton,EVE,Liverpool,LIV,,,,,4,3
 112,12,2026-11-29T14:05:00Z,2026-11-29 15:05,False,False,0,Brighton,BHA,Newcastle,NEW,,,,,3,4
 113,12,2026-11-29T14:05:00Z,2026-11-29 15:05,False,False,0,Crystal Palace,CRY,Hull City,HUL,,,,,2,2
