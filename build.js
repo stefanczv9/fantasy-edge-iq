@@ -274,8 +274,6 @@ try {
     const isCore = /(dashboard|defense-vs-position|domestic-competitions|players)\/index\.html$/.test(rel) || ['index.html','sr/index.html','el/index.html'].includes(rel) || /^(?:sr\/|el\/)?(?:euroleague|eurocup|premier-league)\/index\.html$/.test(rel);
     // html lang atribut mora odgovarati jeziku putanje (team-analyzer kopije su EN)
     if (lang) { const h0 = fs.readFileSync(f, 'utf8'); if (h0.includes('<html lang="en"')) fs.writeFileSync(f, h0.replace('<html lang="en"', '<html lang="' + lang + '"')); }
-    // html lang atribut mora odgovarati jeziku putanje (team-analyzer kopije su EN)
-    if (lang) { const h0 = fs.readFileSync(f, 'utf8'); if (h0.includes('<html lang="en"')) fs.writeFileSync(f, h0.replace('<html lang="en"', '<html lang="' + lang + '"')); }
     if (!isCore) continue;
     let html = stripInjected(fs.readFileSync(f, 'utf8'));
     // ---- stale round-preview linkovi ---------------------------------------------------------
@@ -378,6 +376,15 @@ try {
   }
   console.log(`faza5: hreflang na ${n} stranica`);
 })();
+
+// ---- FAZA 6: The Under Club — Telegram brava ----------------------------------------------------
+// Trazi Telegram login + provjeru clanstva preko /api/telegram-verify.
+// Ako API nije podesen, brava radi u soft rezimu (sajt se ne zakljucava zauvijek).
+try {
+  require('./build_telegram_gate.js').run(pub);
+} catch (e) {
+  console.log('gate skip: ' + (e && e.message ? e.message : e));
+}
 
 // ---- provjera --------------------------------------------------------------------------------
 for (const must of ['index.html', 'euroleague/dashboard/index.html', 'sr/index.html', 'el/index.html']) {
