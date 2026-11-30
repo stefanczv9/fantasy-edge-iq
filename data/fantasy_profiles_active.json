@@ -40,7 +40,7 @@
     "quotation": 20.1,
     "avg_fantasy_pts": 25.74,
     "total_plus": 3.1000000000000014,
-    "popularity": 0.518,
+    "popularity": 0.519,
     "is_on_fire": true,
     "is_injured": false,
     "started_from_bench": false
@@ -247,7 +247,7 @@
     "quotation": 12.8,
     "avg_fantasy_pts": 14.26,
     "total_plus": 0.40000000000000036,
-    "popularity": 0.029,
+    "popularity": 0.03,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -454,7 +454,7 @@
     "quotation": 15.3,
     "avg_fantasy_pts": 18.51,
     "total_plus": 1.700000000000001,
-    "popularity": 0.21,
+    "popularity": 0.211,
     "is_on_fire": true,
     "is_injured": false,
     "started_from_bench": false
@@ -546,7 +546,7 @@
     "quotation": 17.1,
     "avg_fantasy_pts": 21.37,
     "total_plus": 2.200000000000001,
-    "popularity": 0.165,
+    "popularity": 0.164,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -707,7 +707,7 @@
     "quotation": 10.8,
     "avg_fantasy_pts": 13.1,
     "total_plus": 0.7000000000000011,
-    "popularity": 0.098,
+    "popularity": 0.097,
     "is_on_fire": true,
     "is_injured": false,
     "started_from_bench": true
@@ -1190,7 +1190,7 @@
     "quotation": 10.2,
     "avg_fantasy_pts": 13.55,
     "total_plus": 2.0999999999999996,
-    "popularity": 0.166,
+    "popularity": 0.165,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -1236,7 +1236,7 @@
     "quotation": 9.5,
     "avg_fantasy_pts": 12.74,
     "total_plus": 2,
-    "popularity": 0.083,
+    "popularity": 0.082,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -1259,7 +1259,7 @@
     "quotation": 15.1,
     "avg_fantasy_pts": 17.31,
     "total_plus": 1.0999999999999996,
-    "popularity": 0.136,
+    "popularity": 0.137,
     "is_on_fire": true,
     "is_injured": false,
     "started_from_bench": false
@@ -1604,7 +1604,7 @@
     "quotation": 10.1,
     "avg_fantasy_pts": 10.36,
     "total_plus": 0.09999999999999964,
-    "popularity": 0.072,
+    "popularity": 0.073,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -1719,7 +1719,7 @@
     "quotation": 8.6,
     "avg_fantasy_pts": 7.75,
     "total_plus": -1,
-    "popularity": 0.022,
+    "popularity": 0.023,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -1788,7 +1788,7 @@
     "quotation": 6.8,
     "avg_fantasy_pts": 6.65,
     "total_plus": -0.7000000000000002,
-    "popularity": 0.009,
+    "popularity": 0.01,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -1811,7 +1811,7 @@
     "quotation": 10.7,
     "avg_fantasy_pts": 13.22,
     "total_plus": 1.8999999999999986,
-    "popularity": 0.027,
+    "popularity": 0.028,
     "is_on_fire": true,
     "is_injured": false,
     "started_from_bench": false
@@ -1834,7 +1834,7 @@
     "quotation": 10.6,
     "avg_fantasy_pts": 11.43,
     "total_plus": 0.5999999999999996,
-    "popularity": 0.069,
+    "popularity": 0.07,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -1972,7 +1972,7 @@
     "quotation": 4.3,
     "avg_fantasy_pts": 4.92,
     "total_plus": -0.2999999999999998,
-    "popularity": 0.018,
+    "popularity": 0.019,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": true
@@ -1995,7 +1995,7 @@
     "quotation": 8.4,
     "avg_fantasy_pts": 7.5,
     "total_plus": -0.5999999999999996,
-    "popularity": 0.052,
+    "popularity": 0.053,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -2087,7 +2087,7 @@
     "quotation": 5.1,
     "avg_fantasy_pts": 0,
     "total_plus": -1.4000000000000004,
-    "popularity": 0.006,
+    "popularity": 0.005,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": true
@@ -2340,7 +2340,7 @@
     "quotation": 6.2,
     "avg_fantasy_pts": 2.5,
     "total_plus": -1.2999999999999998,
-    "popularity": 0.074,
+    "popularity": 0.073,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -2363,7 +2363,7 @@
     "quotation": 4.7,
     "avg_fantasy_pts": -1.07,
     "total_plus": -2.3,
-    "popularity": 0.038,
+    "popularity": 0.037,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -2524,7 +2524,7 @@
     "quotation": 4.7,
     "avg_fantasy_pts": 9.92,
     "total_plus": 0.20000000000000018,
-    "popularity": 0.091,
+    "popularity": 0.093,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": true
@@ -2547,7 +2547,7 @@
     "quotation": 6.1,
     "avg_fantasy_pts": 3.93,
     "total_plus": -0.9000000000000004,
-    "popularity": 0.163,
+    "popularity": 0.16,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -2685,7 +2685,7 @@
     "quotation": 4.5,
     "avg_fantasy_pts": 4.43,
     "total_plus": -0.5,
-    "popularity": 0.075,
+    "popularity": 0.074,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": true
@@ -2754,7 +2754,7 @@
     "quotation": 4.2,
     "avg_fantasy_pts": -6.43,
     "total_plus": -0.7999999999999998,
-    "popularity": 0.014,
+    "popularity": 0.015,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -2823,7 +2823,7 @@
     "quotation": 4.2,
     "avg_fantasy_pts": -3.93,
     "total_plus": -2.3,
-    "popularity": 0.045,
+    "popularity": 0.046,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -3007,7 +3007,7 @@
     "quotation": 4.2,
     "avg_fantasy_pts": -2.86,
     "total_plus": -0.7999999999999998,
-    "popularity": 0.053,
+    "popularity": 0.052,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -3352,7 +3352,7 @@
     "quotation": 11.7,
     "avg_fantasy_pts": 14.21,
     "total_plus": 1.3999999999999986,
-    "popularity": 0.1,
+    "popularity": 0.099,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": true
@@ -3398,7 +3398,7 @@
     "quotation": 5.2,
     "avg_fantasy_pts": 3.21,
     "total_plus": 0.20000000000000018,
-    "popularity": 0.063,
+    "popularity": 0.064,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -3674,7 +3674,7 @@
     "quotation": 4,
     "avg_fantasy_pts": -4.29,
     "total_plus": -2,
-    "popularity": 0.02,
+    "popularity": 0.019,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -3904,7 +3904,7 @@
     "quotation": 7.7,
     "avg_fantasy_pts": 7.62,
     "total_plus": -0.7999999999999998,
-    "popularity": 0.008,
+    "popularity": 0.007,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": true
@@ -3950,7 +3950,7 @@
     "quotation": 4.3,
     "avg_fantasy_pts": 0.71,
     "total_plus": -1.7000000000000002,
-    "popularity": 0.037,
+    "popularity": 0.036,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -4226,7 +4226,7 @@
     "quotation": 6.1,
     "avg_fantasy_pts": 5.69,
     "total_plus": -0.40000000000000036,
-    "popularity": 0.014,
+    "popularity": 0.015,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -4249,7 +4249,7 @@
     "quotation": 6.7,
     "avg_fantasy_pts": 2.5,
     "total_plus": -1.7999999999999998,
-    "popularity": 0.046,
+    "popularity": 0.048,
     "is_on_fire": null,
     "is_injured": false,
     "started_from_bench": true
@@ -4433,7 +4433,7 @@
     "quotation": 15.9,
     "avg_fantasy_pts": 19.01,
     "total_plus": 1.3000000000000007,
-    "popularity": 0.073,
+    "popularity": 0.072,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -4709,7 +4709,7 @@
     "quotation": 10.4,
     "avg_fantasy_pts": 12.7,
     "total_plus": 1,
-    "popularity": 0.109,
+    "popularity": 0.111,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -5284,7 +5284,7 @@
     "quotation": 8.5,
     "avg_fantasy_pts": 10.9,
     "total_plus": 1.7000000000000002,
-    "popularity": 0.16,
+    "popularity": 0.159,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -5859,7 +5859,7 @@
     "quotation": 4,
     "avg_fantasy_pts": 2.23,
     "total_plus": 0,
-    "popularity": 0.018,
+    "popularity": 0.019,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": true
@@ -6089,7 +6089,7 @@
     "quotation": 12.1,
     "avg_fantasy_pts": 20.15,
     "total_plus": 5.6,
-    "popularity": 0.289,
+    "popularity": 0.29,
     "is_on_fire": true,
     "is_injured": false,
     "started_from_bench": true
@@ -6227,7 +6227,7 @@
     "quotation": 4.7,
     "avg_fantasy_pts": 4.36,
     "total_plus": 0.7000000000000002,
-    "popularity": 0.127,
+    "popularity": 0.128,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": true
@@ -6572,7 +6572,7 @@
     "quotation": 7.2,
     "avg_fantasy_pts": 7.22,
     "total_plus": 0.20000000000000018,
-    "popularity": 0.061,
+    "popularity": 0.062,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -7101,7 +7101,7 @@
     "quotation": 11.4,
     "avg_fantasy_pts": 13.42,
     "total_plus": 0.8000000000000007,
-    "popularity": 0.036,
+    "popularity": 0.035,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
@@ -8205,7 +8205,7 @@
     "quotation": 7,
     "avg_fantasy_pts": 6.32,
     "total_plus": -1.1999999999999993,
-    "popularity": 0.031,
+    "popularity": 0.03,
     "is_on_fire": false,
     "is_injured": false,
     "started_from_bench": false
