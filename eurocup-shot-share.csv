@@ -7,10 +7,10 @@ shot_share_rank,name,team_abbr,pos_short,price,player_fga_pg,team_fga_pg,shot_sh
 6,Quincy Olivari,TRE,G,10.7,14.38,68.9,20.9,29.0,0.423,12.9,12.25,12.25,15.0,0.496,19.85,,1.14,2.69,"WKS(A,FDR 2.1) · CHE(A,FDR 2.5) · JLB(H,FDR 2.5) · BUD(A,FDR 3.4) · NAP(H,FDR 2.8)",False,False,1.4
 7,Breein Tyree,PBC,G,12.8,12.75,61.5,20.7,21.9,0.787,17.4,17.25,17.25,19.38,0.582,23.26,,1.35,3.03,"BOS(H,FDR 3.3) · LIE(H,FDR 3.5) · ULM(A,FDR 2.1) · BKS(H,FDR 4.4) · ROM(A,FDR 1.9)",False,False,13.6
 7,Reggie Perry,BOS,F,13.8,12.25,59.3,20.7,23.8,0.715,16.3,17.0,17.0,16.38,0.515,20.61,,1.23,3.22,"PBC(A,FDR 4.3) · ULM(H,FDR 1.8) · BKS(A,FDR 4.6) · ROM(H,FDR 1.7) · BLK(A,FDR 3.7)",False,False,4.8
-9,Cedi Osman,PBC,F,16.8,12.33,61.5,20.0,31.2,0.79,8.7,24.67,24.67,22.17,0.395,15.79,,1.47,3.03,"BOS(H,FDR 3.3) · LIE(H,FDR 3.5) · ULM(A,FDR 2.1) · BKS(H,FDR 4.4) · ROM(A,FDR 1.9)",True,False,26.2
+9,Cedi Osman,PBC,F,16.8,12.33,61.5,20.0,31.2,0.79,8.7,24.67,24.67,22.17,0.395,15.79,,1.47,3.03,"BOS(H,FDR 3.3) · LIE(H,FDR 3.5) · ULM(A,FDR 2.1) · BKS(H,FDR 4.4) · ROM(A,FDR 1.9)",True,False,26.1
 9,Devin Robinson,WKS,F,14.2,12.57,63.0,20.0,29.0,0.626,20.2,18.14,18.14,16.86,0.434,17.37,,1.28,2.48,"TRE(H,FDR 1.4) · NAP(A,FDR 3.1) · CHE(H,FDR 2.3) · TOF(A,FDR 2.9) · JLB(A,FDR 2.8)",False,False,2.5
 11,Henri Drell,NEP,F,8.5,12.62,63.5,19.9,27.6,0.436,11.7,12.0,12.0,15.88,0.458,18.33,,1.41,2.78,"CHE(H,FDR 2.3) · JLB(A,FDR 2.8) · BUD(H,FDR 3.2) · NAP(A,FDR 3.1) · TOF(H,FDR 2.6)",False,True,3.3
-12,Jerrick Harding,TTA,G,14.5,11.88,60.5,19.6,26.1,0.579,15.1,15.12,15.12,16.88,0.455,18.18,,1.04,2.93,"RMA(A,FDR 2.6) · URV(H,FDR 3.1) · SIA(A,FDR 3.1) · LDN(H,FDR 4.4) · SKY(A,FDR 1.5)",False,False,1.5
+12,Jerrick Harding,TTA,G,14.5,11.88,60.5,19.6,26.1,0.579,15.1,15.12,15.12,16.88,0.455,18.18,,1.04,2.93,"RMA(A,FDR 2.6) · URV(H,FDR 3.1) · SIA(A,FDR 3.1) · LDN(H,FDR 4.4) · SKY(A,FDR 1.5)",False,False,1.6
 13,Darnelle Edge,BLK,G,9.8,12.0,61.4,19.5,30.9,0.378,10.3,11.67,11.67,12.33,0.389,15.55,,1.19,3.38,"BKS(A,FDR 4.6) · ROM(H,FDR 1.7) · LIE(A,FDR 3.8) · MAN(A,FDR 3.6) · BOS(H,FDR 3.3)",False,True,0.3
 13,Kenny Lofton Jr,JLM,F,16.2,12.38,63.6,19.5,24.0,0.934,21.1,22.38,22.38,20.25,0.516,20.66,,1.38,2.81,"COL(H,FDR 3.6) · BUR(H,FDR 2.4) · RIG(A,FDR 2.7) · MSB(H,FDR 2.2) · ARI(A,FDR 3.1)",False,False,35.1
 15,Dj Steward,BUR,G,12.4,12.17,63.7,19.1,23.3,0.708,5.7,16.5,16.5,17.0,0.522,20.88,,1.33,2.92,"ARI(H,FDR 2.9) · JLM(A,FDR 4.6) · DER(H,FDR 2.4) · RIG(A,FDR 2.7) · ROS(A,FDR 2.0)",True,False,1.2
@@ -25,7 +25,7 @@ shot_share_rank,name,team_abbr,pos_short,price,player_fga_pg,team_fga_pg,shot_sh
 23,Malachi Flynn,BKS,G,15.0,11.12,63.6,17.5,24.9,0.542,13.3,13.5,13.5,14.38,0.446,17.86,,0.9,3.3,"BLK(H,FDR 3.5) · MAN(A,FDR 3.6) · BOS(H,FDR 3.3) · PBC(A,FDR 4.3) · ULM(H,FDR 1.8)",False,False,8.6
 23,Zach Nutall,TOF,G,9.8,11.57,66.0,17.5,23.8,0.474,10.6,11.29,11.29,13.57,0.486,19.43,,1.15,2.55,"JLB(H,FDR 2.5) · BUD(A,FDR 3.4) · NAP(H,FDR 2.8) · WKS(H,FDR 1.9) · NEP(A,FDR 2.1)",False,True,0.4
 26,Cobe Williams,CHE,G,10.9,11.62,67.0,17.3,21.9,0.526,12.2,11.5,11.5,14.62,0.531,21.25,,1.06,2.32,"NEP(A,FDR 2.1) · TRE(H,FDR 1.4) · WKS(A,FDR 2.1) · JLB(A,FDR 2.8) · BUD(H,FDR 3.2)",False,False,1.4
-27,Bryce Jones,TOF,G,17.0,11.38,66.0,17.2,30.7,0.696,21.9,21.38,21.38,18.62,0.37,14.81,,1.26,2.55,"JLB(H,FDR 2.5) · BUD(A,FDR 3.4) · NAP(H,FDR 2.8) · WKS(H,FDR 1.9) · NEP(A,FDR 2.1)",False,False,15.0
+27,Bryce Jones,TOF,G,17.0,11.38,66.0,17.2,30.7,0.696,21.9,21.38,21.38,18.62,0.37,14.81,,1.26,2.55,"JLB(H,FDR 2.5) · BUD(A,FDR 3.4) · NAP(H,FDR 2.8) · WKS(H,FDR 1.9) · NEP(A,FDR 2.1)",False,False,15.1
 27,Marcus Foster,PBC,G,12.2,10.57,61.5,17.2,22.7,0.573,11.9,13.0,13.0,14.57,0.466,18.66,,1.07,3.03,"BOS(H,FDR 3.3) · LIE(H,FDR 3.5) · ULM(A,FDR 2.1) · BKS(H,FDR 4.4) · ROM(A,FDR 1.9)",False,True,3.7
 29,Glynn Watson,URV,G,13.4,11.38,67.1,17.0,25.6,0.538,15.1,13.75,13.75,14.0,0.445,17.8,,1.03,3.12,"UBT(H,FDR 2.0) · TTA(A,FDR 3.9) · RMA(H,FDR 2.3) · LLT(H,FDR 4.3) · SIA(A,FDR 3.1)",False,False,1.8
 30,Aleksandar Stoimenov,BLK,G,6.4,10.38,61.4,16.9,20.7,0.126,2.2,2.62,2.62,10.12,0.501,20.03,,0.41,3.38,"BKS(A,FDR 4.6) · ROM(H,FDR 1.7) · LIE(A,FDR 3.8) · MAN(A,FDR 3.6) · BOS(H,FDR 3.3)",False,True,0.4
@@ -142,7 +142,7 @@ shot_share_rank,name,team_abbr,pos_short,price,player_fga_pg,team_fga_pg,shot_sh
 140,Malcolm Hill,UBT,F,11.3,6.75,63.7,10.6,19.4,0.503,9.1,9.75,9.75,9.88,0.348,13.94,,0.86,3.28,"URV(A,FDR 3.4) · SIA(H,FDR 2.8) · LDN(A,FDR 4.6) · SKY(H,FDR 1.3) · LLT(H,FDR 4.3)",False,False,0.6
 140,Trevion Williams,BKS,C,13.7,6.75,63.6,10.6,21.1,0.623,13.5,13.12,13.12,8.62,0.32,12.82,,0.96,3.3,"BLK(H,FDR 3.5) · MAN(A,FDR 3.6) · BOS(H,FDR 3.3) · PBC(A,FDR 4.3) · ULM(H,FDR 1.8)",False,False,8.8
 143,Amedeo Tessitori,URV,C,10.2,7.0,67.1,10.4,21.7,0.771,16.9,16.71,16.71,10.0,0.323,12.91,,1.64,3.12,"UBT(H,FDR 2.0) · TTA(A,FDR 3.9) · RMA(H,FDR 2.3) · LLT(H,FDR 4.3) · SIA(A,FDR 3.1)",False,True,8.7
-143,Brynton Lemar,RMA,G,9.9,7.0,67.0,10.4,21.3,0.665,12.8,14.2,14.2,10.8,0.328,13.12,,1.43,3.75,"TTA(H,FDR 3.6) · LLT(H,FDR 4.3) · URV(A,FDR 3.4) · SIA(H,FDR 2.8) · LDN(A,FDR 4.6)",False,True,0.7
+143,Brynton Lemar,RMA,G,9.9,7.0,67.0,10.4,21.3,0.665,12.8,14.2,14.2,10.8,0.328,13.12,,1.43,3.75,"TTA(H,FDR 3.6) · LLT(H,FDR 4.3) · URV(A,FDR 3.4) · SIA(H,FDR 2.8) · LDN(A,FDR 4.6)",False,True,0.6
 143,Iverson Molinar,BUD,G,9.4,6.83,65.9,10.4,18.2,0.394,6.3,7.17,7.17,9.0,0.375,15.0,,0.76,2.34,"NAP(A,FDR 3.1) · TOF(H,FDR 2.6) · NEP(A,FDR 2.1) · TRE(H,FDR 1.4) · CHE(A,FDR 2.5)",False,True,1.1
 143,Jackson White,NAP,F,11.6,6.62,63.400000000000006,10.4,21.1,0.662,14.8,14.0,14.0,10.38,0.313,12.54,,1.21,2.29,"BUD(H,FDR 3.2) · WKS(H,FDR 1.9) · TOF(A,FDR 2.9) · NEP(H,FDR 1.8) · TRE(A,FDR 1.7)",False,False,1.5
 143,Yogi Ferrell,BUD,G,15.6,6.88,65.9,10.4,22.0,0.818,17.9,18.0,18.0,12.38,0.312,12.49,,1.15,2.34,"NAP(A,FDR 3.1) · TOF(H,FDR 2.6) · NEP(A,FDR 2.1) · TRE(H,FDR 1.4) · CHE(A,FDR 2.5)",False,False,6.1
@@ -172,7 +172,7 @@ shot_share_rank,name,team_abbr,pos_short,price,player_fga_pg,team_fga_pg,shot_sh
 171,Simas Jarumbauskas,SIA,F,8.8,5.71,60.1,9.5,19.0,0.458,9.2,8.71,8.71,8.57,0.301,12.03,,0.99,2.57,"SKY(H,FDR 1.3) · UBT(A,FDR 2.3) · TTA(H,FDR 3.6) · RMA(A,FDR 2.6) · URV(H,FDR 3.1)",False,False,0.4
 172,Daniel Diez,BUR,F,7.0,6.0,63.7,9.4,17.9,0.453,6.7,8.12,8.12,5.88,0.335,13.39,,1.16,2.92,"ARI(H,FDR 2.9) · JLM(A,FDR 4.6) · DER(H,FDR 2.4) · RIG(A,FDR 2.7) · ROS(A,FDR 2.0)",False,True,1.2
 172,E.j. Liddell,ARI,F,13.0,5.88,62.8,9.4,20.0,0.719,14.5,14.38,14.38,9.88,0.294,11.75,,1.11,3.07,"BUR(A,FDR 2.7) · DER(A,FDR 2.6) · ROS(H,FDR 1.8) · COL(A,FDR 3.9) · JLM(H,FDR 4.4)",False,False,4.0
-172,Marko Simonovic,ROM,C,10.1,5.86,62.1,9.4,19.0,0.743,12.0,14.14,14.14,11.0,0.308,12.31,,1.4,3.69,"LIE(A,FDR 3.8) · BLK(A,FDR 3.7) · MAN(H,FDR 3.4) · BOS(A,FDR 3.5) · PBC(H,FDR 4.0)",False,True,3.7
+172,Marko Simonovic,ROM,C,10.1,5.86,62.1,9.4,19.0,0.743,12.0,14.14,14.14,11.0,0.308,12.31,,1.4,3.69,"LIE(A,FDR 3.8) · BLK(A,FDR 3.7) · MAN(H,FDR 3.4) · BOS(A,FDR 3.5) · PBC(H,FDR 4.0)",False,True,3.6
 172,Melvin Ajinca,MSB,G,7.3,6.29,67.0,9.4,20.9,0.212,4.3,4.43,4.43,7.43,0.301,12.05,,0.61,3.02,"DER(H,FDR 2.4) · ROS(A,FDR 2.0) · COL(H,FDR 3.6) · JLM(A,FDR 4.6) · RIG(H,FDR 2.5)",False,True,1.1
 172,Otis Livingston Ii,UBT,G,9.7,6.0,63.7,9.4,23.5,0.405,9.0,9.5,9.5,7.67,0.256,10.23,,0.98,3.28,"URV(A,FDR 3.4) · SIA(H,FDR 2.8) · LDN(A,FDR 4.6) · SKY(H,FDR 1.3) · LLT(H,FDR 4.3)",False,False,0.3
 177,Aljami Durham,DER,G,9.0,6.12,65.69999999999999,9.3,17.0,0.323,5.2,5.5,5.5,7.5,0.359,14.37,,0.61,2.72,"MSB(A,FDR 2.4) · ARI(H,FDR 2.9) · BUR(A,FDR 2.7) · ROS(A,FDR 2.0) · COL(H,FDR 3.6)",False,False,0.2
@@ -248,9 +248,9 @@ shot_share_rank,name,team_abbr,pos_short,price,player_fga_pg,team_fga_pg,shot_sh
 245,Jamuni Mcneace,TOF,C,9.5,4.57,66.0,6.9,15.9,0.585,8.3,9.29,9.29,6.86,0.288,11.51,,0.98,2.55,"JLB(H,FDR 2.5) · BUD(A,FDR 3.4) · NAP(H,FDR 2.8) · WKS(H,FDR 1.9) · NEP(A,FDR 2.1)",False,True,0.9
 245,Stefan Djordjevic,BUD,C,10.5,4.57,65.9,6.9,11.0,0.611,5.7,6.71,6.71,6.14,0.416,16.65,,0.64,2.34,"NAP(A,FDR 3.1) · TOF(H,FDR 2.6) · NEP(A,FDR 2.1) · TRE(H,FDR 1.4) · CHE(A,FDR 2.5)",False,False,0.9
 249,Marial Shayok,BUD,F,8.5,4.5,65.9,6.8,12.4,0.382,5.0,4.75,4.75,5.5,0.362,14.49,,0.56,2.34,"NAP(A,FDR 3.1) · TOF(H,FDR 2.6) · NEP(A,FDR 2.1) · TRE(H,FDR 1.4) · CHE(A,FDR 2.5)",False,True,0.5
-249,Radii Caisin,SKY,F,5.4,4.5,66.0,6.8,20.3,0.321,5.7,6.5,6.5,6.0,0.222,8.88,,1.2,3.58,"SIA(A,FDR 3.1) · LDN(H,FDR 4.4) · LLT(A,FDR 4.6) · UBT(A,FDR 2.3) · TTA(H,FDR 3.6)",False,True,3.0
+249,Radii Caisin,SKY,F,5.4,4.5,66.0,6.8,20.3,0.321,5.7,6.5,6.5,6.0,0.222,8.88,,1.2,3.58,"SIA(A,FDR 3.1) · LDN(H,FDR 4.4) · LLT(A,FDR 4.6) · UBT(A,FDR 2.3) · TTA(H,FDR 3.6)",False,True,2.9
 251,Arnas Berucka,NEP,G,5.5,4.25,63.5,6.7,14.4,0.484,6.3,7.0,7.0,8.25,0.294,11.77,,1.27,2.78,"CHE(H,FDR 2.3) · JLB(A,FDR 2.8) · BUD(H,FDR 3.2) · NAP(A,FDR 3.1) · TOF(H,FDR 2.6)",False,True,1.1
-251,Ethan Happ,LLT,F,10.4,4.2,62.8,6.7,14.4,0.722,8.1,10.4,10.4,8.0,0.292,11.66,,1.0,2.76,"LDN(H,FDR 4.4) · RMA(A,FDR 2.6) · SKY(H,FDR 1.3) · URV(A,FDR 3.4) · UBT(A,FDR 2.3)",False,True,0.5
+251,Ethan Happ,LLT,F,10.4,4.2,62.8,6.7,14.4,0.722,8.1,10.4,10.4,8.0,0.292,11.66,,1.0,2.76,"LDN(H,FDR 4.4) · RMA(A,FDR 2.6) · SKY(H,FDR 1.3) · URV(A,FDR 3.4) · UBT(A,FDR 2.3)",False,True,0.4
 251,Toms Skuja,RIG,G,8.5,4.33,64.4,6.7,14.2,0.223,3.1,3.17,3.17,4.67,0.305,12.18,,0.37,2.98,"ROS(H,FDR 1.8) · COL(A,FDR 3.9) · JLM(H,FDR 4.4) · BUR(H,FDR 2.4) · MSB(A,FDR 2.4)",False,False,0.1
 254,Bruno Fitipaldo,LLT,G,7.4,4.14,62.8,6.6,20.1,0.348,6.4,7.0,7.0,4.43,0.206,8.25,,0.95,2.76,"LDN(H,FDR 4.4) · RMA(A,FDR 2.6) · SKY(H,FDR 1.3) · URV(A,FDR 3.4) · UBT(A,FDR 2.3)",False,False,0.7
 254,Elias Baggette,ROS,G,5.0,4.33,65.3,6.6,10.4,0.193,1.7,2.0,2.0,3.83,0.418,16.74,,0.4,2.56,"RIG(A,FDR 2.7) · MSB(H,FDR 2.2) · ARI(A,FDR 3.1) · DER(H,FDR 2.4) · BUR(H,FDR 2.4)",False,True,0.3
@@ -259,7 +259,7 @@ shot_share_rank,name,team_abbr,pos_short,price,player_fga_pg,team_fga_pg,shot_sh
 258,Dusan Radosavljevic,BUR,G,5.1,4.0,63.7,6.3,17.8,0.182,2.8,3.25,3.25,5.12,0.224,8.96,,0.64,2.92,"ARI(H,FDR 2.9) · JLM(A,FDR 4.6) · DER(H,FDR 2.4) · RIG(A,FDR 2.7) · ROS(A,FDR 2.0)",False,True,0.9
 258,Raiquan Gray,PBC,F,9.7,3.86,61.5,6.3,25.0,0.212,4.8,5.29,5.29,3.86,0.154,6.17,,0.55,3.03,"BOS(H,FDR 3.3) · LIE(H,FDR 3.5) · ULM(A,FDR 2.1) · BKS(H,FDR 4.4) · ROM(A,FDR 1.9)",False,True,0.9
 258,Tauras Jogela,SIA,F,7.4,3.8,60.1,6.3,14.6,0.451,5.9,6.6,6.6,5.8,0.26,10.39,,0.89,2.57,"SKY(H,FDR 1.3) · UBT(A,FDR 2.3) · TTA(H,FDR 3.6) · RMA(A,FDR 2.6) · URV(H,FDR 3.1)",False,True,0.5
-261,Ade Adebayo,LDN,G,4.5,4.0,64.7,6.2,12.7,0.394,4.5,5.0,5.0,5.0,0.315,12.61,,1.11,2.86,"LLT(A,FDR 4.6) · SKY(A,FDR 1.5) · UBT(H,FDR 2.0) · TTA(A,FDR 3.9) · RMA(H,FDR 2.3)",False,True,0.9
+261,Ade Adebayo,LDN,G,4.5,4.0,64.7,6.2,12.7,0.394,4.5,5.0,5.0,5.0,0.315,12.61,,1.11,2.86,"LLT(A,FDR 4.6) · SKY(A,FDR 1.5) · UBT(H,FDR 2.0) · TTA(A,FDR 3.9) · RMA(H,FDR 2.3)",False,True,1.0
 261,Darion Atkins,CHE,C,7.9,4.14,67.0,6.2,12.5,0.24,2.5,3.0,3.0,4.14,0.332,13.26,,0.38,2.32,"NEP(A,FDR 2.1) · TRE(H,FDR 1.4) · WKS(A,FDR 2.1) · JLB(A,FDR 2.8) · BUD(H,FDR 3.2)",False,True,0.2
 261,Gabrielius Maldunas,LIE,C,7.5,3.75,60.0,6.2,20.4,0.35,6.9,7.12,7.12,4.62,0.184,7.37,,0.95,3.03,"ROM(H,FDR 1.7) · PBC(A,FDR 4.3) · BLK(H,FDR 3.5) · ULM(A,FDR 2.1) · MAN(A,FDR 3.6)",False,True,0.7
 261,Isaac Johnson,RIG,C,9.8,4.0,64.4,6.2,16.8,0.317,8.0,5.33,5.33,5.0,0.238,9.53,,0.54,2.98,"ROS(H,FDR 1.8) · COL(A,FDR 3.9) · JLM(H,FDR 4.4) · BUR(H,FDR 2.4) · MSB(A,FDR 2.4)",False,True,0.3
@@ -320,7 +320,7 @@ shot_share_rank,name,team_abbr,pos_short,price,player_fga_pg,team_fga_pg,shot_sh
 317,Pablo Tamba,MAN,F,6.0,2.86,65.3,4.4,13.0,0.35,4.0,4.57,4.57,3.43,0.219,8.76,,0.76,3.07,"ULM(A,FDR 2.1) · BKS(H,FDR 4.4) · ROM(A,FDR 1.9) · BLK(H,FDR 3.5) · LIE(H,FDR 3.5)",False,True,0.4
 320,Anthony Wrzeszcz,WKS,G,4.6,2.71,63.0,4.3,8.1,-0.194,-1.3,-1.57,-1.57,1.14,0.335,13.42,,-0.34,2.48,"TRE(H,FDR 1.4) · NAP(A,FDR 3.1) · CHE(H,FDR 2.3) · TOF(A,FDR 2.9) · JLB(A,FDR 2.8)",False,True,0.2
 320,Goktug Bas,TTA,F,4.3,2.6,60.5,4.3,12.0,0.218,2.1,2.6,2.6,2.8,0.218,8.71,,0.6,2.93,"RMA(A,FDR 2.6) · URV(H,FDR 3.1) · SIA(A,FDR 3.1) · LDN(H,FDR 4.4) · SKY(A,FDR 1.5)",False,True,0.9
-320,Ugo Doumbia,MSB,G,5.5,2.88,67.0,4.3,14.3,0.377,4.7,5.38,5.38,2.75,0.201,8.06,,0.98,3.02,"DER(H,FDR 2.4) · ROS(A,FDR 2.0) · COL(H,FDR 3.6) · JLM(A,FDR 4.6) · RIG(H,FDR 2.5)",False,True,1.3
+320,Ugo Doumbia,MSB,G,5.5,2.88,67.0,4.3,14.3,0.377,4.7,5.38,5.38,2.75,0.201,8.06,,0.98,3.02,"DER(H,FDR 2.4) · ROS(A,FDR 2.0) · COL(H,FDR 3.6) · JLM(A,FDR 4.6) · RIG(H,FDR 2.5)",False,True,1.2
 323,Zygimantas Simonis,LIE,G,4.4,2.5,60.0,4.2,7.3,-0.137,2.5,-1.0,-1.0,1.5,0.344,13.75,,-0.23,3.03,"ROM(H,FDR 1.7) · PBC(A,FDR 4.3) · BLK(H,FDR 3.5) · ULM(A,FDR 2.1) · MAN(A,FDR 3.6)",False,True,0.3
 324,Dimitar Dimitrov,BLK,F,7.0,2.5,61.4,4.1,16.9,0.059,2.3,1.0,1.0,2.5,0.148,5.91,,0.14,3.38,"BKS(A,FDR 4.6) · ROM(H,FDR 1.7) · LIE(A,FDR 3.8) · MAN(A,FDR 3.6) · BOS(H,FDR 3.3)",False,False,0.2
 324,Martin Sotirov,BLK,G,5.7,2.5,61.4,4.1,7.1,0.259,1.2,1.83,1.83,2.5,0.354,14.15,,0.32,3.38,"BKS(A,FDR 4.6) · ROM(H,FDR 1.7) · LIE(A,FDR 3.8) · MAN(A,FDR 3.6) · BOS(H,FDR 3.3)",False,True,0.2
@@ -355,7 +355,7 @@ shot_share_rank,name,team_abbr,pos_short,price,player_fga_pg,team_fga_pg,shot_sh
 354,Donatas Motiejunas,PBC,C,8.5,1.83,61.5,3.0,6.4,0.55,2.6,3.5,3.5,3.33,0.288,11.52,,0.41,3.03,"BOS(H,FDR 3.3) · LIE(H,FDR 3.5) · ULM(A,FDR 2.1) · BKS(H,FDR 4.4) · ROM(A,FDR 1.9)",False,True,0.8
 355,Assane Sankare,NAP,F,4.0,1.83,63.400000000000006,2.9,4.8,0.421,1.5,2.0,2.0,2.17,0.386,15.45,,0.5,2.29,"BUD(H,FDR 3.2) · WKS(H,FDR 1.9) · TOF(A,FDR 2.9) · NEP(H,FDR 1.8) · TRE(A,FDR 1.7)",False,True,4.2
 355,Gytis Nemeiksa,LIE,F,5.4,1.75,60.0,2.9,10.0,0.398,3.1,4.0,4.0,2.25,0.174,6.96,,0.74,3.03,"ROM(H,FDR 1.7) · PBC(A,FDR 4.3) · BLK(H,FDR 3.5) · ULM(A,FDR 2.1) · MAN(A,FDR 3.6)",False,True,0.7
-355,Hector Alderete,LLT,F,4.0,1.8,62.8,2.9,11.5,0.035,0.3,0.4,0.4,1.6,0.157,6.28,,0.1,2.76,"LDN(H,FDR 4.4) · RMA(A,FDR 2.6) · SKY(H,FDR 1.3) · URV(A,FDR 3.4) · UBT(A,FDR 2.3)",False,True,1.1
+355,Hector Alderete,LLT,F,4.0,1.8,62.8,2.9,11.5,0.035,0.3,0.4,0.4,1.6,0.157,6.28,,0.1,2.76,"LDN(H,FDR 4.4) · RMA(A,FDR 2.6) · SKY(H,FDR 1.3) · URV(A,FDR 3.4) · UBT(A,FDR 2.3)",False,True,1.0
 355,Kadin Shedrick,JLB,C,7.9,1.88,65.1,2.9,14.2,0.448,5.3,6.38,6.38,3.88,0.132,5.26,,0.81,2.1,"TOF(A,FDR 2.9) · NEP(H,FDR 1.8) · TRE(A,FDR 1.7) · CHE(H,FDR 2.3) · WKS(H,FDR 1.9)",False,False,0.3
 359,Elias Rodl,CHE,F,4.0,1.86,67.0,2.8,7.8,0.164,1.0,1.29,1.29,2.57,0.237,9.47,,0.32,2.32,"NEP(A,FDR 2.1) · TRE(H,FDR 1.4) · WKS(A,FDR 2.1) · JLB(A,FDR 2.8) · BUD(H,FDR 3.2)",False,True,0.6
 359,Stefan Jovic,ARI,G,7.7,1.75,62.8,2.8,12.3,0.203,3.5,2.5,2.5,2.0,0.142,5.69,,0.32,3.07,"BUR(A,FDR 2.7) · DER(A,FDR 2.6) · ROS(H,FDR 1.8) · COL(A,FDR 3.9) · JLM(H,FDR 4.4)",False,True,0.9
