@@ -119,7 +119,7 @@ fixture_id,event,kickoff_utc,kickoff_local,started,finished,minutes,home_team,ho
 115,12,2026-11-29T14:05:00Z,2026-11-29 15:05,True,True,90,Fulham,FUL,Bournemouth,BOU,1.0,2.0,1-2,BOU,3,3
 120,12,2026-11-29T14:05:00Z,2026-11-29 15:05,True,True,90,Sunderland,SUN,Spurs,TOT,0.0,2.0,0-2,TOT,3,3
 111,12,2026-11-29T16:30:00Z,2026-11-29 17:30,True,True,90,Arsenal,ARS,Man City,MCI,2.0,2.0,2-2,,4,5
-125,13,2026-12-01T20:00:00Z,2026-12-01 21:00,False,False,0,Coventry City,COV,Ipswich Town,IPS,,,,,2,2
+125,13,2026-12-01T20:00:00Z,2026-12-01 21:00,True,False,90,Coventry City,COV,Ipswich Town,IPS,2.0,0.0,,,2,2
 124,13,2026-12-02T19:30:00Z,2026-12-02 20:30,False,False,0,Chelsea,CHE,Crystal Palace,CRY,,,,,2,4
 126,13,2026-12-02T19:30:00Z,2026-12-02 20:30,False,False,0,Hull City,HUL,Nott'm Forest,NFO,,,,,3,2
 127,13,2026-12-02T19:30:00Z,2026-12-02 20:30,False,False,0,Liverpool,LIV,Sunderland,SUN,,,,,2,4
