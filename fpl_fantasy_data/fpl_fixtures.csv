@@ -120,14 +120,14 @@ fixture_id,event,kickoff_utc,kickoff_local,started,finished,minutes,home_team,ho
 120,12,2026-11-29T14:05:00Z,2026-11-29 15:05,True,True,90,Sunderland,SUN,Spurs,TOT,0.0,2.0,0-2,TOT,3,3
 111,12,2026-11-29T16:30:00Z,2026-11-29 17:30,True,True,90,Arsenal,ARS,Man City,MCI,2.0,2.0,2-2,,4,5
 125,13,2026-12-01T20:00:00Z,2026-12-01 21:00,True,False,90,Coventry City,COV,Ipswich Town,IPS,2.0,0.0,,,2,2
-124,13,2026-12-02T19:30:00Z,2026-12-02 20:30,False,False,0,Chelsea,CHE,Crystal Palace,CRY,,,,,2,4
-126,13,2026-12-02T19:30:00Z,2026-12-02 20:30,False,False,0,Hull City,HUL,Nott'm Forest,NFO,,,,,3,2
-127,13,2026-12-02T19:30:00Z,2026-12-02 20:30,False,False,0,Liverpool,LIV,Sunderland,SUN,,,,,2,4
-128,13,2026-12-02T19:30:00Z,2026-12-02 20:30,False,False,0,Man City,MCI,Leeds,LEE,,,,,3,5
-121,13,2026-12-02T20:15:00Z,2026-12-02 21:15,False,False,0,Aston Villa,AVL,Everton,EVE,,,,,3,3
-122,13,2026-12-02T20:15:00Z,2026-12-02 21:15,False,False,0,Bournemouth,BOU,Brighton,BHA,,,,,4,4
-123,13,2026-12-02T20:15:00Z,2026-12-02 21:15,False,False,0,Brentford,BRE,Arsenal,ARS,,,,,4,4
-129,13,2026-12-02T20:15:00Z,2026-12-02 21:15,False,False,0,Newcastle,NEW,Man Utd,MUN,,,,,3,3
+124,13,2026-12-02T19:30:00Z,2026-12-02 20:30,True,False,90,Chelsea,CHE,Crystal Palace,CRY,2.0,1.0,,,2,4
+126,13,2026-12-02T19:30:00Z,2026-12-02 20:30,True,False,90,Hull City,HUL,Nott'm Forest,NFO,1.0,1.0,,,3,2
+127,13,2026-12-02T19:30:00Z,2026-12-02 20:30,True,False,90,Liverpool,LIV,Sunderland,SUN,2.0,1.0,,,2,4
+128,13,2026-12-02T19:30:00Z,2026-12-02 20:30,True,False,90,Man City,MCI,Leeds,LEE,2.0,0.0,,,3,5
+121,13,2026-12-02T20:15:00Z,2026-12-02 21:15,True,False,90,Aston Villa,AVL,Everton,EVE,2.0,1.0,,,3,3
+122,13,2026-12-02T20:15:00Z,2026-12-02 21:15,True,False,90,Bournemouth,BOU,Brighton,BHA,0.0,0.0,,,4,4
+123,13,2026-12-02T20:15:00Z,2026-12-02 21:15,True,False,90,Brentford,BRE,Arsenal,ARS,1.0,1.0,,,4,4
+129,13,2026-12-02T20:15:00Z,2026-12-02 21:15,True,False,90,Newcastle,NEW,Man Utd,MUN,2.0,1.0,,,3,3
 130,13,2026-12-03T20:00:00Z,2026-12-03 21:00,False,False,0,Spurs,TOT,Fulham,FUL,,,,,2,3
 134,14,2026-12-05T12:30:00Z,2026-12-05 13:30,False,False,0,Chelsea,CHE,Liverpool,LIV,,,,,4,4
 131,14,2026-12-05T15:00:00Z,2026-12-05 16:00,False,False,0,Aston Villa,AVL,Crystal Palace,CRY,,,,,2,3
